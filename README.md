@@ -2,18 +2,18 @@
 
 ### João Vitor Rodrigues Teodoro
 
-Computer Science student at UEL (Universidade Estadual de Londrina, Brazil).
+I study Computer Science at UEL (Universidade Estadual de Londrina, Brazil).
 
-Previously worked for 2 years (2,501 hours) as a Software Development Intern at ATI-UEL, migrating Jakarta EE REST APIs to Quarkus, building Flutter/Dart mobile features, and automating Oracle Forms to Oracle APEX migrations with LLMs.
+From 2024 to 2026, I worked 2,501 hours as a Software Development Intern at ATI-UEL. I migrated Jakarta EE REST APIs to Quarkus and built mobile features in Flutter. I also wrote LLM-assisted scripts to convert Oracle Forms to Oracle APEX.
 
-**Stack**
+#### Stack
 - **Languages:** Python, Java, C, Dart, SQL (PostgreSQL, Oracle PL/SQL)
-- **Tools & Data:** Quarkus, Flutter, Neo4j, Git, Linux/Windows
+- **Tools and data:** Quarkus, Flutter, Neo4j, Git, Linux, Windows
 
-**Current focus**
-- Undergraduate thesis on Time Series (kNN-TSPI)
-- Data Structures & Algorithms in C, Databases, and Compilers
+#### Current focus
+- Undergraduate thesis on time series (kNN-TSPI)
+- Data structures and algorithms in C, databases, and compilers
 
-**Contact**
+#### Contact
 - [LinkedIn](https://www.linkedin.com/in/joao-vitor-rodrigues-teodoro/)
 - [joaovitor.rt2001@gmail.com](mailto:joaovitor.rt2001@gmail.com)
